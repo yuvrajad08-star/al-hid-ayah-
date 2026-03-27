@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-islamic-green: #2D5A27;
+  --color-islamic-blue: #1E3A5F;
+  --color-islamic-cream: #FDFBF7;
+  --color-islamic-gold: #D4AF37;
+  --color-islamic-mint: #E8F5E9;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 4s ease-in-out infinite;
+}
+
+.sanctuary-bg {
+  background: radial-gradient(circle at top, #FDFBF7 0%, #E8F5E9 100%);
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  color: var(--color-islamic-green);
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.markdown-body blockquote {
+  border-left: 4px solid var(--color-islamic-gold);
+  padding-left: 1rem;
+  font-style: italic;
+  margin: 1rem 0;
+  background: rgba(212, 175, 55, 0.05);
+}
